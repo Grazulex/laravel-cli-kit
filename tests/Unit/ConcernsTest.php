@@ -1,9 +1,9 @@
 <?php
 
-use App\Console\Commands\Concerns\WithStyledOutput;
+use App\Console\Commands\Concerns\WithAsyncTasks;
 use App\Console\Commands\Concerns\WithProgressBar;
 use App\Console\Commands\Concerns\WithSpinner;
-use App\Console\Commands\Concerns\WithAsyncTasks;
+use App\Console\Commands\Concerns\WithStyledOutput;
 
 it('can load WithStyledOutput trait', function () {
     expect(trait_exists(WithStyledOutput::class))->toBeTrue();
